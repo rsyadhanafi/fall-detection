@@ -1,0 +1,26 @@
+﻿# Bobot model & dataset
+*.pt
+*.onnx
+*.mp4
+*.avi
+uploaded_images/
+dataset/
+
+# Log & output runtime
+*.log
+fall_history.json
+notDj_history.json
+output_fall_detection.*
+
+# Environment & cache Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
